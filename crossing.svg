@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="504" viewBox="0 0 1040 504" role="img" aria-labelledby="title desc">
+<title id="title">The same crossing on one and two layers</title>
+<desc id="desc">Both producer processes finish successfully. The gate rejects the shared center and accepts a separate layer joined by two vias.</desc>
+<rect width="1040" height="504" rx="18" fill="#edf3f8"/>
+<text x="32" y="43" text-anchor="start" fill="#142d44" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">One crossing, two delivery decisions</text>
+<path d="M698 34 L720 34" stroke="#2260bc" stroke-width="6" stroke-linecap="round"/>
+<text x="731" y="40" text-anchor="start" fill="#142d44" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500">East–west</text>
+<path d="M856 34 L878 34" stroke="#7b42bc" stroke-width="6" stroke-linecap="round"/>
+<text x="889" y="40" text-anchor="start" fill="#142d44" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500">North–south</text>
+<rect x="20" y="66" width="490" height="418" rx="14" fill="white"/>
+<text x="42" y="101" text-anchor="start" fill="#142d44" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">One layer</text>
+<text x="488" y="100" text-anchor="end" fill="#b53b23" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">REJECT</text>
+<text x="42" y="128" text-anchor="start" fill="#435e74" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500">Producer exit 0    /    Gate exit 2</text>
+<polygon points="265,196 417,264 265,332 113,264" fill="#e2edf6" fill-opacity="0.46"/>
+<path d="M265 196 L113 264" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<path d="M265 196 L417 264" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="265" cy="196" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="189" cy="230" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="113" cy="264" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<path d="M341 230 L189 298" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<path d="M189 230 L341 298" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="341" cy="230" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="265" cy="264" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="189" cy="298" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<path d="M417 264 L265 332" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<path d="M113 264 L265 332" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="417" cy="264" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="341" cy="298" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="265" cy="332" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<text x="44" y="270" text-anchor="start" fill="#435e74" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Z0</text>
+<path d="M189 230 L265 264" stroke="#2260bc" stroke-width="8" stroke-linecap="round"/>
+<path d="M265 264 L341 298" stroke="#2260bc" stroke-width="8" stroke-linecap="round"/>
+<path d="M341 230 L265 264" stroke="#7b42bc" stroke-width="8" stroke-linecap="round"/>
+<path d="M265 264 L189 298" stroke="#7b42bc" stroke-width="8" stroke-linecap="round"/>
+<circle cx="189" cy="230" r="9" fill="#2260bc" stroke="white" stroke-width="2"/>
+<circle cx="341" cy="298" r="9" fill="#2260bc" stroke="white" stroke-width="2"/>
+<circle cx="341" cy="230" r="9" fill="#7b42bc" stroke="white" stroke-width="2"/>
+<circle cx="189" cy="298" r="9" fill="#7b42bc" stroke="white" stroke-width="2"/>
+<circle cx="265" cy="264" r="18" fill="#b53b23" stroke="white" stroke-width="3"/>
+<path d="M258 271 L272 257" stroke="white" stroke-width="3" stroke-linecap="round"/>
+<path d="M258 257 L272 271" stroke="white" stroke-width="3" stroke-linecap="round"/>
+<path d="M42 406 L488 406" stroke="#d2dee8" stroke-width="1" stroke-linecap="round"/>
+<text x="42" y="437" text-anchor="start" fill="#b53b23" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">Shared vertex (1, 1, 0)</text>
+<text x="42" y="464" text-anchor="start" fill="#435e74" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500">Excess 1    /    0 bytes on stdout</text>
+<rect x="530" y="66" width="490" height="418" rx="14" fill="white"/>
+<text x="552" y="101" text-anchor="start" fill="#142d44" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Two layers</text>
+<text x="998" y="100" text-anchor="end" fill="#006e56" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">ACCEPT</text>
+<text x="552" y="128" text-anchor="start" fill="#435e74" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500">Producer exit 0    /    Gate exit 0</text>
+<polygon points="750,254 902,322 750,390 598,322" fill="#e2edf6" fill-opacity="0.46"/>
+<path d="M750 254 L598 322" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<path d="M750 254 L902 322" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="750" cy="254" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="674" cy="288" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="598" cy="322" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<path d="M826 288 L674 356" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<path d="M674 288 L826 356" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="826" cy="288" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="750" cy="322" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="674" cy="356" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<path d="M902 322 L750 390" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<path d="M598 322 L750 390" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="902" cy="322" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="826" cy="356" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="750" cy="390" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<text x="554" y="328" text-anchor="start" fill="#435e74" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Z0</text>
+<path d="M674 288 L750 322" stroke="#2260bc" stroke-width="8" stroke-linecap="round"/>
+<path d="M750 322 L826 356" stroke="#2260bc" stroke-width="8" stroke-linecap="round"/>
+<polygon points="800,144 952,212 800,280 648,212" fill="#e2edf6" fill-opacity="0.46"/>
+<path d="M800 144 L648 212" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<path d="M800 144 L952 212" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="800" cy="144" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="724" cy="178" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="648" cy="212" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<path d="M876 178 L724 246" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<path d="M724 178 L876 246" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="876" cy="178" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="800" cy="212" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="724" cy="246" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<path d="M952 212 L800 280" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<path d="M648 212 L800 280" stroke="#adc3d6" stroke-width="2" stroke-linecap="round"/>
+<circle cx="952" cy="212" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="876" cy="246" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<circle cx="800" cy="280" r="4" fill="#7996ae" stroke="none" stroke-width="0"/>
+<text x="554" y="218" text-anchor="start" fill="#435e74" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Z1</text>
+<path d="M876 178 L800 212" stroke="#7b42bc" stroke-width="8" stroke-linecap="round"/>
+<path d="M800 212 L724 246" stroke="#7b42bc" stroke-width="8" stroke-linecap="round"/>
+<path d="M826 288 L876 178" stroke="white" stroke-width="10" stroke-linecap="round"/>
+<path d="M826 288 L876 178" stroke="#7b42bc" stroke-width="5" stroke-linecap="round"/>
+<circle cx="826" cy="288" r="8" fill="white" stroke="#7b42bc" stroke-width="4"/>
+<circle cx="876" cy="178" r="8" fill="white" stroke="#7b42bc" stroke-width="4"/>
+<path d="M724 246 L674 356" stroke="white" stroke-width="10" stroke-linecap="round"/>
+<path d="M724 246 L674 356" stroke="#7b42bc" stroke-width="5" stroke-linecap="round"/>
+<circle cx="724" cy="246" r="8" fill="white" stroke="#7b42bc" stroke-width="4"/>
+<circle cx="674" cy="356" r="8" fill="white" stroke="#7b42bc" stroke-width="4"/>
+<circle cx="674" cy="288" r="9" fill="#2260bc" stroke="white" stroke-width="2"/>
+<circle cx="826" cy="356" r="9" fill="#2260bc" stroke="white" stroke-width="2"/>
+<circle cx="826" cy="288" r="9" fill="#7b42bc" stroke="white" stroke-width="2"/>
+<circle cx="674" cy="356" r="9" fill="#7b42bc" stroke="white" stroke-width="2"/>
+<path d="M552 406 L998 406" stroke="#d2dee8" stroke-width="1" stroke-linecap="round"/>
+<text x="552" y="437" text-anchor="start" fill="#006e56" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">2 vias</text>
+<text x="552" y="464" text-anchor="start" fill="#435e74" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="500">Excess 0    /    214 bytes on stdout</text>
+</svg>
