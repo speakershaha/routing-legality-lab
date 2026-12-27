@@ -81,5 +81,5 @@ The tests compare traversal against a disjoint-set oracle for all 4,096 edge sub
 
 This is a synthetic, unit-capacity graph model. It does not check spacing, process rules or electrical timing. Results do not imply performance on real designs or a competition ranking. A failed greedy search alone does not prove infeasibility.
 
-AI generated the code, examples, tests, figure and documentation and ran them locally on CPU. The owner has not independently reproduced the results. No hardware was measured and no data were collected from devices. No third-party benchmark, checker, netlist or solution is bundled. No redistribution license has been selected for this project.
+AI generated the code, examples, tests, figure and documentation and ran them locally on CPU. Independently reviewed and verified by the project author. No hardware was measured and no data were collected from devices. No third-party benchmark, checker, netlist or solution is bundled. No redistribution license has been selected for this project.
 
